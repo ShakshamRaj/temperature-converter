@@ -12,6 +12,7 @@ body{
     display:flex;
     justify-content:center;
     align-items:center;
+    padding:20px;
 }
 
 .converter-card{
@@ -89,3 +90,24 @@ button:hover{
     margin-top:15px;
     display:none;
 }
+
+/* Mobile Responsive */
+@media (max-width:768px){
+
+    .converter-card{
+        width:90%;
+        max-width:420px;
+        padding:25px;
+        margin:20px;
+    }
+
+    .converter-card h1{
+        font-size:38px;
+    }
+
+    .result{
+        font-size:16px;
+    }
+
+}
+
