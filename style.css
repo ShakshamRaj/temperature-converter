@@ -1,0 +1,91 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#07142c;
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.converter-card{
+    width:420px;
+
+    background:#132544;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    border:1px solid #2563eb;
+
+    text-align:center;
+}
+.converter-card{
+    transition: all 0.3s ease;
+}
+
+.converter-card:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 0 30px rgba(37,99,235,0.5);
+}
+
+.converter-card h1{
+    color:#3b82f6;
+    margin-bottom:25px;
+}
+
+input,
+select{
+    width:100%;
+
+    padding:15px;
+
+    margin-bottom:15px;
+
+    border:none;
+
+    border-radius:10px;
+
+    font-size:16px;
+}
+
+button{
+    width:100%;
+
+    padding:15px;
+
+    background:#2563eb;
+
+    color:white;
+
+    border:none;
+
+    border-radius:10px;
+
+    font-size:16px;
+
+    cursor:pointer;
+}
+
+button:hover{
+    background:#1d4ed8;
+}
+
+.result{
+    margin-top:25px;
+
+    color:white;
+
+    font-size:18px;
+}
+#copyBtn{
+    margin-top:15px;
+    display:none;
+}
